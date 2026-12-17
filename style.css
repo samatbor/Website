@@ -109,7 +109,19 @@ a:focus-visible {
 
 /* Opening block */
 
-.intro { padding: 4rem 0 2.5rem; }
+.intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2.5rem;
+  padding: 4rem 0 2.5rem;
+}
+.portrait {
+  flex: none;
+  width: 11.5rem;
+  height: auto;
+  border-radius: 4px;
+}
 
 h1 {
   margin: 0 0 0.6rem;
@@ -238,7 +250,13 @@ footer {
 
 @media (max-width: 46rem) {
   body { font-size: 1.06rem; }
-  .intro { padding: 2.5rem 0 1.8rem; }
+  .intro {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    gap: 1.4rem;
+    padding: 2.5rem 0 1.8rem;
+  }
+  .portrait { width: 8rem; }
   .lede { font-size: 1.15rem; }
   section { display: block; padding: 1.8rem 0; }
   section > h2 { margin: 0 0 1rem; }
